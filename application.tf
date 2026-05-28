@@ -74,8 +74,8 @@ resource "aws_launch_template" "this" {
   }
 
   network_interfaces {
-    security_groups       = [data.aws_security_group.ec2_sg.id, data.aws_security_group.http_sg.id]
-    delete_on_termination = true
+    security_groups             = [data.aws_security_group.ec2_sg.id, data.aws_security_group.http_sg.id]
+    delete_on_termination       = true
     associate_public_ip_address = true
   }
 

@@ -9,4 +9,4 @@ asg_max_size         = 2
 vpc_id             = "vpc-0842b954cee62308d"
 public_subnet_ids  = ["subnet-0a39edabd8ff5101e", "subnet-02c5f63df23cbf395"]
 private_subnet_ids = ["subnet-0b9d5681918db65c8", "subnet-0bf81639ea3ab8eaa"]
-asg_subnet_ids = ["subnet-0a39edabd8ff5101e", "subnet-02c5f63df23cbf395"]
+asg_subnet_ids     = ["subnet-0a39edabd8ff5101e", "subnet-02c5f63df23cbf395"]
