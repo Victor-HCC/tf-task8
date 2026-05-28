@@ -1,0 +1,6 @@
+*.terraform*
+*.tfstate*
+.DS_Store
+cache
+
+.exported-variables
